@@ -1,0 +1,110 @@
+# ===== Secrets & Credentials =====
+.env
+.env.*
+!.env.example
+*.env
+credentials.json
+token.json
+**/credentials.json
+**/token.json
+*.pem
+*.key
+
+# ===== Browser / Auth Sessions =====
+.linkedin_session/
+.whatsapp_session/
+*_session/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+env/
+ENV/
+
+# ===== Node =====
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json.bak
+
+# ===== Logs (runtime data, contains personal info) =====
+logs/
+pm2-logs/
+*.log
+*.log.gz
+
+# ===== Vault Runtime Data (personal/business data — keep code, exclude data) =====
+AI_Employee_Vault/Inbox/
+AI_Employee_Vault/Needs_Action/
+AI_Employee_Vault/Needs_Review/
+AI_Employee_Vault/Pending_Approval/
+AI_Employee_Vault/In_Progress/
+AI_Employee_Vault/Done/
+AI_Employee_Vault/Approved/
+AI_Employee_Vault/Rejected/
+AI_Employee_Vault/Quarantine/
+AI_Employee_Vault/Queue/
+AI_Employee_Vault/Reports/
+AI_Employee_Vault/To_Post/
+AI_Employee_Vault/Plans/
+AI_Employee_Vault/Logs/
+AI_Employee_Vault/Alerts/
+AI_Employee_Vault/Analytics/
+AI_Employee_Vault/Dashboard.md
+AI_Employee_Vault/Business_Goals.md
+AI_Employee_Vault/Company_Handbook.md
+
+# ===== CEO Briefings (personal weekly reports) =====
+CEO_Briefings/*.md
+!CEO_Briefings/README.md
+
+# ===== Obsidian =====
+.obsidian/
+**/.obsidian/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===== Claude Code local config =====
+.claude/settings.local.json
+
+# ===== Windows Task Scheduler XML (machine-specific paths) =====
+tasks/*.xml
+
+# ===== Misc =====
+nul
+*.bak
+*.tmp
+debug_screenshots/
+
+# ===== Tracked example files (allowlist) =====
+!.env.example
+!credentials.json.example

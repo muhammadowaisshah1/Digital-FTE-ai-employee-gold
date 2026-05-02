@@ -1,0 +1,16 @@
+# ===== Gold Tier AI Employee — Python Dependencies =====
+# Install with: pip install -r requirements.txt
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Google APIs (Gmail OAuth, Gmail API)
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+google-api-python-client>=2.100.0
+
+# Browser automation (LinkedIn, WhatsApp Web)
+playwright>=1.40.0
+
+# After install, run once:
+#   playwright install chromium
